@@ -96,7 +96,9 @@ payload:
   - DOMAIN-SUFFIX,hgemby.qzz.io
   # > 探花
   - DOMAIN-SUFFIX,tanhuatv.site
-
+  # > hxd
+  - DOMAIN-SUFFIX,emby.as174.com
+  - DOMAIN-SUFFIX,emby.as174.de
 
   
   
