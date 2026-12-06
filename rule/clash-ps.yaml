@@ -15,9 +15,5 @@ payload:
   - DOMAIN-SUFFIX,embyplus.org
   # > 起点站td
   - DOMAIN-SUFFIX,startspoint.com
-  # > hxd
-  - DOMAIN-SUFFIX,emby.as174.com
-  - DOMAIN-SUFFIX,emby.as174.de
-  - DOMAIN-SUFFIX,9kg.hxdemby.com
   # > polo
   - DOMAIN-SUFFIX,poloemby.xyz
