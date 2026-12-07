@@ -212,8 +212,9 @@ payload:
   # > 看看鸭
   - DOMAIN-SUFFIX,www.kankanya.me
 
-
-# > 短剧
+  # > rex
+  - DOMAIN-SUFFIX,linizu1977.com
+  # > 短剧
   # 七猫
   - DOMAIN-SUFFIX,qmplaylet.com
   - DOMAIN-SUFFIX,wtzw.com
@@ -249,8 +250,7 @@ payload:
   - DOMAIN-SUFFIX,9ddm.com
 
 
-  # > rex
-  - DOMAIN-SUFFIX,linizu1977.com
+
 
 
 
