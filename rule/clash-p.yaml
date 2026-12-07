@@ -16,14 +16,6 @@ payload:
   # > cc音乐plex
   - DOMAIN-SUFFIX,plex.ccemby.live
   - DOMAIN-SUFFIX,plex.embycc.link
-  # > 瓜子web
-  - DOMAIN-SUFFIX,apinew.uozvr.com
-  - DOMAIN-SUFFIX,doudou.pet
-  - DOMAIN-SUFFIX,claw.cloud
-  - DOMAIN-SUFFIX,vd.jiunuow.com
-  - DOMAIN-SUFFIX,wjm.eny7kg.com
-  - DOMAIN-SUFFIX,api.zaqohu.com
-  - DOMAIN-SUFFIX,api.w32z7vtd.com
   # > 剧迷
   - DOMAIN-SUFFIX,gimy01.tv
   # > 爱瓜TV
@@ -44,14 +36,14 @@ payload:
   - DOMAIN-SUFFIX,jable.tv
   # > missav
   - DOMAIN-KEYWORD,missav
+  # > 片帝
+  - DOMAIN-SUFFIX,dongpian17.com
   
   # > emby
   # > 予初
   - DOMAIN-SUFFIX,aaa.yusen6.ccwu.cc
-
   # > 非越
   - DOMAIN-SUFFIX,media.emby.pro
-
   # > 狗
   - DOMAIN-SUFFIX,lite.saturdayent.top
   # > 一之
@@ -72,7 +64,6 @@ payload:
   # > nanflix
   - DOMAIN-SUFFIX,nanflix.net
   - DOMAIN-SUFFIX,tnx.one
-
   # > NYA
   - DOMAIN-SUFFIX,emby.bangumi.ca
   # > 肥牛
@@ -82,10 +73,8 @@ payload:
   # > 彩虹
   - DOMAIN-SUFFIX,feiyue.lol
   - DOMAIN-SUFFIX,xxlb.net
-
-  
-
-  # > 2
+  # > 一之
+  - DOMAIN-SUFFIX,emby.ichinosekotomi.com
   # > pili
   - DOMAIN-KEYWORD,pilipili
   
