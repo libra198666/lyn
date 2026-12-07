@@ -37,21 +37,30 @@ DOMAIN-SUFFIX,github.moeyy.xyz
 DOMAIN-SUFFIX,cdn.v2ex.com
 # > douyin
 DOMAIN-SUFFIX,dahhxxttxs.com
-# > 花卷
-DOMAIN-SUFFIX,hjzhencai.top
-
-
 # > 未日音乐
 DOMAIN-SUFFIX,mefun.org
 # > 南瓜音乐
 DOMAIN-SUFFIX,nangua.de
+# > git
+DOMAIN,fastly.jsdelivr.net
+DOMAIN,mirror.ghproxy.com
+# > 股吧
+DOMAIN-SUFFIX,push2.eastmoney.com 
+# > 探索页（直连）
+DOMAIN-SUFFIX,infuseku.xyz
+# > finallshell
+DOMAIN-SUFFIX,hostbuf.com
+# > ter
+DOMAIN-SUFFIX,termius.com
 
 
-# > 杂项
+# > 玩偶
 DOMAIN-SUFFIX,mlink.cc
 DOMAIN-SUFFIX,tv.yydsys.top
 DOMAIN-SUFFIX,tv.yydsys.cc
 DOMAIN-SUFFIX,tvbox.catvod.com
+# > panta139
+DOMAIN-SUFFIX,91panta.cn
 # > 立播
 DOMAIN-SUFFIX,libvio.mov
 DOMAIN-SUFFIX,www.libvio.cc
@@ -61,6 +70,8 @@ DOMAIN-SUFFIX,libvio.art
 DOMAIN-SUFFIX,libvio.vip
 DOMAIN-SUFFIX,libvio.pw
 DOMAIN-SUFFIX,libvio.link
+# > 花卷
+DOMAIN-SUFFIX,hjzhencai.top
 
 
 # > Emby
@@ -140,29 +151,9 @@ DOMAIN-SUFFIX,emby3.mcjoker.xyz
 DOMAIN-SUFFIX,aliz.work
 
 
-# > 6v电影
-DOMAIN-SUFFIX,6v520.com
-# > 包子
-DOMAIN-SUFFIX,cn.baozimh.com
-# > 素白白
-DOMAIN-SUFFIX,subaibaiys.com
-DOMAIN-SUFFIX,wangchuanxin.top
-# > 人人
-DOMAIN-SUFFIX,rttks.com
-# > 新视觉
-DOMAIN-SUFFIX,hdmyy.com
 
-# > git
-DOMAIN,fastly.jsdelivr.net
-DOMAIN,mirror.ghproxy.com
-# > 股吧
-DOMAIN-SUFFIX,push2.eastmoney.com 
-# > 探索页（直连）
-DOMAIN-SUFFIX,infuseku.xyz
-# > finallshell
-DOMAIN-SUFFIX,hostbuf.com
-# > ter
-DOMAIN-SUFFIX,termius.com
+
+
 
 
 
