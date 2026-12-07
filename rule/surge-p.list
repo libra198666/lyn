@@ -29,14 +29,14 @@ DOMAIN-SUFFIX,www.v2ex.com
 DOMAIN-SUFFIX,jable.tv
 # > missav
 DOMAIN-KEYWORD,missav
+# > 片帝
+DOMAIN-SUFFIX,dongpian17.com
 
 # > emby
 # > 予初
 DOMAIN-SUFFIX,aaa.yusen6.ccwu.cc
-
 # > 非越
 DOMAIN-SUFFIX,media.emby.pro
-
 # > 狗
 DOMAIN-SUFFIX,lite.saturdayent.top
 # > 月饼
@@ -55,7 +55,6 @@ DOMAIN-SUFFIX,eggtartemby.itsmyduty.top
 # > nanflix
 DOMAIN-SUFFIX,nanflix.net
 DOMAIN-SUFFIX,tnx.one
-
 # > NYA
 DOMAIN-SUFFIX,emby.bangumi.ca
 # > feiniu
@@ -67,12 +66,8 @@ DOMAIN-SUFFIX,feiyue.lol
 DOMAIN-SUFFIX,xxlb.net
 # > 一之
 DOMAIN-SUFFIX,emby.ichinosekotomi.com
-
-
-# > 2
 # > pili
 DOMAIN-KEYWORD,pilipili
-
 
 # > P
 # > 游骑兵
@@ -84,8 +79,6 @@ DOMAIN-SUFFIX,tanhuatv.site
 # > hxd porn
 DOMAIN-SUFFIX,emby.as174.com
 DOMAIN-SUFFIX,emby.as174.de
-
-
 
 # > rex  
 # > 2048
