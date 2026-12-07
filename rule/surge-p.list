@@ -13,7 +13,9 @@ DOMAIN-SUFFIX,tgtodrive.top
 DOMAIN,cc.coemn.com
 DOMAIN-SUFFIX,carryz.net
 # > 剧迷
-DOMAIN-SUFFIX,gimy01.tv
+DOMAIN-SUFFIX,gimy01.tv+
+# > 爱瓜TV
+DOMAIN-SUFFIX,cf186.yfvodcdn.com
 # > 4kmp
 DOMAIN-SUFFIX,4kmp.com
 
