@@ -46,38 +46,6 @@ DOMAIN-SUFFIX,mefun.org
 # > 南瓜音乐
 DOMAIN-SUFFIX,nangua.de
 
-# > 不夜站点
-# > panta139
-DOMAIN-SUFFIX,91panta.cn
-# > 瓜子
-DOMAIN-SUFFIX,vd.hxcztech.com
-DOMAIN-SUFFIX,vd.wmvbo.com
-DOMAIN-SUFFIX,api.gudvxty.com
-# > PPNIX
-DOMAIN-SUFFIX,ppnix.com
-# > 荐片
-DOMAIN-SUFFIX,heyingjun.com
-# > 永乐
-DOMAIN-SUFFIX,snv13.tscjzy.com
-DOMAIN-SUFFIX,hnts.ymuuy.com
-# > 乌云
-DOMAIN-SUFFIX,c1.ddbbffcdn.com
-# > 枫叶
-DOMAIN-SUFFIX,high26-playback.com
-# > 独播库
-DOMAIN-SUFFIX,dbokutv.com
-# > 优视频
-DOMAIN-SUFFIX,oledsa.com
-# > 木兮
-DOMAIN-SUFFIX,film.symx.club
-# > 鉴片
-DOMAIN-SUFFIX,video.6w46t.com
-# > 飞快
-DOMAIN-SUFFIX,feikuai.tv
-DOMAIN-SUFFIX,dytt-cine.com
-# > 苹果
-IP-CIDR,23.237.228.132/24,no-resolve
-DOMAIN-SUFFIX,haotv.store
 
 # > 杂项
 DOMAIN-SUFFIX,mlink.cc
