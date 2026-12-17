@@ -82,8 +82,6 @@ payload:
   # > cc
   - DOMAIN-SUFFIX,ccemby.eu.org
   - DOMAIN-SUFFIX,ccisp.eu.org
-  # > peach
-  - DOMAIN-SUFFIX,embymv.cc
   # > polo
   - DOMAIN-SUFFIX,poloco.org
   # > 大v
