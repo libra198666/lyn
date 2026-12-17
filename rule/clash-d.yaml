@@ -247,7 +247,10 @@ payload:
 
   # 围观
   - DOMAIN-SUFFIX,9ddm.com
-
+  # 咕噜
+  - DOMAIN-SUFFIX,xfyvideo.online
+  # 凡客
+  - DOMAIN-SUFFIX,m.fktv.me
 
 
 
